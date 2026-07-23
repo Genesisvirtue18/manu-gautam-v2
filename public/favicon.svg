@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dr. Manu Gautam">
+  <defs>
+    <linearGradient id="f1" x1="6" y1="4" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBEA2B"/>
+      <stop offset="0.45" stop-color="#18B7B2"/>
+      <stop offset="1" stop-color="#0A5F78"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#f1)"/>
+  <path d="M43 11C43 11 34 16 29 22C24 29 22 38 18 44C16 47 14 49 11 50C8 51 7 53 8 55C10 58 15 57 18 55C24 51 29 45 33 39C37 33 39 27 42 22C45 18 49 15 51 14C51 14 55 13 54 9C53 6 48 7 43 11Z" fill="#122A63"/>
+  <path d="M26 18C30 16 35 18 37 22C40 26 39 31 37 36C34 42 29 48 24 52" stroke="#E9F4FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="39" cy="14" r="3" fill="#E9F4FF"/>
+</svg>

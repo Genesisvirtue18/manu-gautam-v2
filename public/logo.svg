@@ -1,0 +1,24 @@
+<svg width="960" height="280" viewBox="0 0 960 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dr. Manu Gautam Orthopaedic Surgeon">
+  <defs>
+    <linearGradient id="g1" x1="26" y1="20" x2="210" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CBEA2B"/>
+      <stop offset="0.45" stop-color="#18B7B2"/>
+      <stop offset="1" stop-color="#0A5F78"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="54" y1="24" x2="160" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142B6E"/>
+      <stop offset="1" stop-color="#0A5F78"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(18 18)">
+    <path d="M54 0H176C196.987 0 214 17.0132 214 38V166C214 187.235 197.272 204.721 176.059 205.626L96.019 208.95C84.0167 209.448 72.9828 215.964 66.8088 226.462L49.2891 256.205C43.3118 266.362 28.535 266.794 22.0282 257.056L2.90688 228.412C0.98462 225.533 0 222.144 0 218.698V58C0 26.5198 22.8431 0 54 0Z" fill="url(#g1)"/>
+    <path d="M170 19C170 19 145 28 130 43C112 61 104 84 94 101C88 111 79 121 67 128C58 133 51 140 49 150C47 159 52 166 62 167C76 168 95 158 114 142C130 128 143 111 149 98C157 80 156 68 162 54C167 43 178 34 184 31C184 31 195 28 191 19C187 10 176 10 170 19Z" fill="#122A63"/>
+    <path d="M87 38C100 33 114 38 123 50C131 61 131 75 126 88C119 106 105 121 92 133C82 141 73 150 67 160C63 167 62 173 66 176C72 180 83 176 90 171C105 160 120 145 133 128C145 112 152 94 153 76C154 58 147 39 131 27C117 17 98 16 83 23L87 38Z" fill="url(#g2)" opacity="0.95"/>
+    <path d="M98 47C107 51 113 59 114 69C115 81 109 95 100 109C93 120 85 130 77 137" stroke="#E9F4FF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M102 41C99 48 93 56 86 63" stroke="#E9F4FF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M85 86C77 88 71 93 67 101" stroke="#E9F4FF" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="123" cy="35" r="8" fill="#E9F4FF"/>
+  </g>
+  <text x="262" y="120" fill="#0F5F6B" font-size="84" font-family="Arial, Helvetica, sans-serif" font-weight="700">Dr. Manu Gautam</text>
+  <text x="262" y="176" fill="#0D1B4D" font-size="42" font-family="Arial, Helvetica, sans-serif" letter-spacing="8">ORTHOPAEDIC SURGEON</text>
+</svg>
